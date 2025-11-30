@@ -1,2 +1,3 @@
-# Image-classification
-image classification model using PyTorch and transfer learning with a pretrained  VGG16/ResNet model. Utilized OpenCV, NumPy, and Pandas for data preprocessing and augmentation
+# AI Programming with Python Project
+
+Project code for Udacity's AI Programming with Python Nanodegree program. In this project, students first develop code for an image classifier built with PyTorch, then convert it into a command line application.
